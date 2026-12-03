@@ -15,9 +15,9 @@
 <h3 align="left">&nbsp; A passionate Software Developer from Türkiye</h3>
 
 
-- 🔭 I’m currently working on **Web Development**
+- 🔭 I’m currently working on **Web Development and Mobile App Development**
 
-- 🌱 I’m currently learning **HTML, CSS, JAVASCRİPT**
+- 🌱 I’m currently learning **React and React Native**
 
 - 🤝 I’m looking for help with **Web Development, App Development**
 
