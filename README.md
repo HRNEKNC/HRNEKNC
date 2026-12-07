@@ -21,7 +21,7 @@
 
 - 🤝 I’m looking for help with **Web Development, App Development**
 
-- 📝 My connections [Harun EKİNCİ](https://linktr.ee/HarunEKINCI](https://harunekinci.vercel.app)
+- 📝 My connections [Harun EKİNCİ] harunekinci.vercel.app
 
 - 📫 How to reach me **harunekincii312@gmail.com**
 
